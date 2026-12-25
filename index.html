@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cebiso: performance reviews that remember the whole year</title>
+  <meta name="description" content="Cebiso keeps a complete record of what people contribute, so performance management takes managers less time and treats employees fairly. Launching soon.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/aleo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="wordmark" href="#main" aria-label="Cebiso, back to top">cebiso</a>
+    <nav aria-label="Main">
+      <a href="#about">About us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap">
+      <h1>Performance reviews that remember the whole year</h1>
+      <div class="hero-side">
+        <p>Cebiso keeps a complete, accurate record of what each person contributes and suggests what to work on next. Managers spend less time on reviews, and employees get a fair one.</p>
+        <p class="hero-action"><a class="button" href="#contact">Get in touch</a> <span>Launching soon</span></p>
+      </div>
+    </section>
+
+    <section class="year wrap" aria-labelledby="year-title">
+      <div class="year-top">
+        <h2 id="year-title">One person’s year at work</h2>
+        <fieldset class="switch" id="view" hidden>
+          <legend class="sr-only">Compare the review</legend>
+          <label><input type="radio" name="view" value="memory"><span>From memory</span></label>
+          <label><input type="radio" name="view" value="record" checked><span>With Cebiso</span></label>
+        </fieldset>
+      </div>
+      <!-- Filled in by script.js -->
+      <div class="chart" id="chart" role="radiogroup" aria-label="Work by month"></div>
+      <div class="detail" id="detail" hidden>
+        <p class="detail-when" id="detail-when"></p>
+        <p class="detail-what" id="detail-what"></p>
+      </div>
+      <p class="year-note"><span id="count" aria-live="polite"></span> This is an invented example to show the idea.</p>
+    </section>
+
+    <section class="benefits wrap" aria-labelledby="benefits-title">
+      <h2 id="benefits-title">Less work for managers, a fairer process for employees</h2>
+      <div class="benefit">
+        <h3>If you manage people</h3>
+        <p>You no longer have to gather information and pull it together before every review. The software does that, so regular performance management becomes something you can keep up with.</p>
+      </div>
+      <div class="benefit">
+        <h3>If you’re being reviewed</h3>
+        <p>Your contributions are captured completely and correctly. You also get suggested action items, so you know what to work on and how to improve.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <h2 id="about-title">About us</h2>
+        <div>
+          <p class="about-lead">Cebiso is a performance management startup, built by a team of industry experts and brilliant minds.</p>
+          <p>We’re in stealth mode while we build, and we’ll launch soon. If you’d like to join the team or hear more, we’d like to hear from you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Join us or get in touch</h2>
+        <p>Tell us a little about yourself and what you have in mind.</p>
+      </div>
+
+      <!-- Set data-endpoint to the URL that should receive submissions (see README). -->
+      <form id="contact-form" data-endpoint="" method="post" novalidate>
+        <fieldset class="reason">
+          <legend>What’s this about?</legend>
+          <label><input type="radio" name="reason" value="Join the team" checked><span>Joining the team</span></label>
+          <label><input type="radio" name="reason" value="General contact"><span>Something else</span></label>
+        </fieldset>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error" data-error="Enter your name.">
+          <p class="error" id="name-error"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" data-error="Enter an email address like name@example.com.">
+          <p class="error" id="email-error"></p>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required aria-describedby="message-error" data-error="Write a short message."></textarea>
+          <p class="error" id="message-error"></p>
+        </div>
+        <button class="button" type="submit">Send message</button>
+        <p class="status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span class="wordmark">cebiso</span>
+    <p>Performance management, launching soon.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
