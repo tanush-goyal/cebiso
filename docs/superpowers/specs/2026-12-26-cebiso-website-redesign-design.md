@@ -116,13 +116,17 @@ the team is the default.
 - Success: "Message sent. We'll reply by email." and the fields clear.
 - Failure: "Your message wasn't sent. Please try again in a few minutes." and
   what the visitor typed stays.
-- Messages go to a form service URL set in one build setting,
-  `VITE_FORM_ENDPOINT`. It receives `reason`, `name`, `email` and `message` as
-  form data. If it is missing, the form says plainly that the message was not
-  sent.
+- Messages go through FormSubmit to the inbox the owner chose. The address is
+  set in one place, `VITE_FORM_ENDPOINT` in `.env`. If it is missing, the form
+  says plainly that the message was not sent.
+- FormSubmit can answer with a 200 status and `success: "false"` (for example,
+  before the inbox is activated). Only `success: "true"` counts as sent.
+- A hidden `_honey` field catches simple spam bots.
 
-**Needed from the owner before launch:** which service or inbox receives the
-messages. The site can be built without it but should not go live without it.
+**Needed from the owner at launch:** FormSubmit emails an activation link the
+first time the live site's form is used. Messages are not delivered until it is
+clicked. The inbox address is visible in the published page; FormSubmit gives
+an alias after activation that can replace it in `.env`.
 
 ## Quality
 
