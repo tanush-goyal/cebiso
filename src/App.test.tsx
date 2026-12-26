@@ -27,3 +27,7 @@ test("opening a link straight to a section scrolls to it", () => {
   expect(scroll.mock.contexts).toEqual([container.querySelector("#contact")])
   location.hash = ""
 })
+
+test("the form uses the FormSubmit code, so no email address is published", () => {
+  expect(import.meta.env.VITE_FORM_ENDPOINT).toMatch(/^https:\/\/formsubmit\.co\/ajax\/[0-9a-f]{32}$/)
+})

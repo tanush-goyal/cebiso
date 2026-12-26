@@ -112,6 +112,16 @@ the team is the default.
 - On phones everything becomes one column, headings shrink, and nothing scrolls
   sideways. The switch stays above its content.
 
+## Magic UI additions
+
+Added at the owner's request after launch, kept few so the site stays calm:
+
+- **Animated beam:** a diagram under the headline. The example's three months
+  flow into Cebiso, then on to the manager and the employee. The light passes
+  twice and stops.
+- **Dot pattern:** a still, faint backdrop behind the headline.
+- **Blur fade:** the example record fills in line by line when switching views.
+
 ## Form behaviour
 
 - Errors appear beside each field and focus moves to the first one.
@@ -128,8 +138,8 @@ the team is the default.
 
 **Needed from the owner at launch:** FormSubmit emails an activation link the
 first time the live site's form is used. Messages are not delivered until it is
-clicked. The inbox address is visible in the published page; FormSubmit gives
-an alias after activation that can replace it in `.env`.
+clicked. `.env` holds
+the code FormSubmit gave for the inbox, so the address is not published.
 
 ## Quality
 

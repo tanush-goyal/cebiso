@@ -1,3 +1,4 @@
+import { BlurFade } from "@/components/ui/blur-fade"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 
@@ -57,20 +58,20 @@ export function AudienceTabs() {
             </CardHeader>
             <CardContent>
               <dl className="space-y-4">
-                {CONTRIBUTIONS.map(({ month, what }) => (
-                  <div key={month}>
+                {CONTRIBUTIONS.map(({ month, what }, i) => (
+                  <BlurFade key={month} delay={i * 0.1}>
                     <dt className="text-sm text-muted-foreground">{month}</dt>
                     <dd>{what}</dd>
-                  </div>
+                  </BlurFade>
                 ))}
               </dl>
               {actions.length > 0 && (
-                <div className="mt-6 rounded-lg bg-muted p-4">
+                <BlurFade delay={CONTRIBUTIONS.length * 0.1} className="mt-6 rounded-lg bg-muted p-4">
                   <p className="font-semibold">Suggested action items</p>
                   <ul className="mt-2 list-disc space-y-1 pl-5 marker:text-primary">
                     {actions.map((action) => <li key={action}>{action}</li>)}
                   </ul>
-                </div>
+                </BlurFade>
               )}
             </CardContent>
           </Card>
