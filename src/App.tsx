@@ -1,9 +1,12 @@
+import { MotionConfig } from "motion/react"
 import { useEffect } from "react"
 import logo from "@/assets/logo.webp"
 import { AudienceTabs } from "@/components/audience-tabs"
 import { ContactForm } from "@/components/contact-form"
+import { RecordFlow } from "@/components/record-flow"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
+import { DotPattern } from "@/components/ui/dot-pattern"
 
 export function App() {
   // The browser looks for the linked section before React has drawn it, so scroll there ourselves
@@ -12,7 +15,7 @@ export function App() {
   }, [])
 
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <a href="#main" className="absolute top-3 left-3 -translate-y-20 rounded-md bg-primary px-4 py-2 text-primary-foreground focus:translate-y-0">
         Skip to content
       </a>
@@ -26,12 +29,18 @@ export function App() {
       </header>
 
       <main id="main" tabIndex={-1} className="outline-none">
-        <section className="px-5 pt-14 pb-16 text-center sm:px-8 md:pt-20 md:pb-24">
+        <section className="relative isolate px-5 pt-14 pb-16 text-center sm:px-8 md:pt-16 md:pb-20">
+          <DotPattern
+            width={28}
+            height={28}
+            className="-z-10 text-border [mask-image:radial-gradient(ellipse_at_center,transparent_35%,black)]"
+          />
           <h1 className="mx-auto max-w-4xl text-5xl leading-none sm:text-6xl md:text-7xl lg:text-8xl lg:leading-[.95]">One record that both sides can trust</h1>
           <p className="mx-auto mt-7 max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground md:text-xl md:leading-relaxed">
             Cebiso captures contributions through the year, so reviews take managers less time and treat employees fairly. Launching soon.
           </p>
           <Button asChild size="lg" className="mt-9 h-12 px-7 text-base"><a href="#contact">Get in touch</a></Button>
+          <div className="mt-14 md:mt-16"><RecordFlow /></div>
         </section>
 
         <section aria-label="What Cebiso does" className="bg-secondary px-5 py-14 sm:px-8 md:py-20">
@@ -67,6 +76,6 @@ export function App() {
         <img src={logo} alt="Cebiso" width={705} height={192} className="h-8 w-auto" />
         <p className="text-muted-foreground">Performance management, launching soon</p>
       </footer>
-    </>
+    </MotionConfig>
   )
 }
