@@ -108,7 +108,8 @@ the team is the default.
 - Type: Bricolage Grotesque throughout, stored with the site, not loaded from
   another service.
 - shadcn/ui components: Button, Card, Tabs, Radio Group, Input, Textarea, Label.
-- The owner's logo in the header and footer, and its "C" as the browser icon.
+- The owner's logo in the header and footer. The browser tab icon is
+  the owner's SVG of the "C"; phones use a PNG of it for home screen shortcuts.
 - On phones everything becomes one column, headings shrink, and nothing scrolls
   sideways. The switch stays above its content.
 
