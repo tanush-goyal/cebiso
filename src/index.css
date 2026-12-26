@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "@fontsource-variable/bricolage-grotesque";
+
+:root {
+  --radius: 1rem;
+  --background: #fff;
+  --foreground: #051e11;
+  --card: #fff;
+  --card-foreground: #051e11;
+  --primary: #015347;
+  --primary-foreground: #fff;
+  --secondary: #dcf3e5;
+  --secondary-foreground: #015347;
+  --muted: #eef8f2;
+  --muted-foreground: #47615a;
+  --accent: #dcf3e5;
+  --accent-foreground: #051e11;
+  --destructive: #b3261e;
+  --border: #c5dfd0;
+  --input: #6f8a80;
+  --ring: #015347;
+}
+
+@theme inline {
+  --font-sans: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+  h1, h2 { @apply font-bold tracking-tight text-balance; }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+}
+
+/* Outside any layer so it wins over the fainter ring built into the components */
+:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
+main:focus-visible {
+  outline: none;
+}
