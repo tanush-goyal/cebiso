@@ -31,9 +31,9 @@
 
 **Interfaces:** Produces `type Message = { reason: string; name: string; email: string; message: string; _honey: string }` and `sendMessage(endpoint: string, message: Message): Promise<void>`, which rejects on any outcome other than confirmed delivery.
 
-- [ ] Test: resolves for `{success:"true"}` and posts JSON containing the four fields, `_honey` and `_subject`.
-- [ ] Test: rejects for 200 `{success:"false"}`, for a 500, and for a network error; passes an abort signal.
-- [ ] Run `npm test`; expect failure. Implement. Run again; expect pass. Commit.
+- [x] Test: resolves for `{success:"true"}` and posts JSON containing the four fields, `_honey` and `_subject`.
+- [x] Test: rejects for 200 `{success:"false"}`, for a 500, and for a network error; passes an abort signal.
+- [x] Run `npm test`; expect failure. Implement. Run again; expect pass. Commit.
 
 ### Task 2: Audience switch and form
 
@@ -41,15 +41,15 @@
 
 **Interfaces:** Consumes `sendMessage`. Produces `AudienceTabs()` and `ContactForm({ endpoint }: { endpoint?: string })`.
 
-- [ ] Test: managers view shows first with no action items; choosing employees shows "Your whole year counts" and "Suggested action items".
-- [ ] Test: empty and spaces-only submits show errors, focus the first bad field and send nothing; a malformed email is rejected.
-- [ ] Test: success clears fields; failure keeps them; missing endpoint says the message wasn't sent; a second press while sending sends nothing.
-- [ ] Run; expect failure. Implement. Run; expect pass. Commit.
+- [x] Test: managers view shows first with no action items; choosing employees shows "Your whole year counts" and "Suggested action items".
+- [x] Test: empty and spaces-only submits show errors, focus the first bad field and send nothing; a malformed email is rejected.
+- [x] Test: success clears fields; failure keeps them; missing endpoint says the message wasn't sent; a second press while sending sends nothing.
+- [x] Run; expect failure. Implement. Run; expect pass. Commit.
 
 ### Task 3: Page
 
-**Files:** Create `index.html`, `public/favicon.svg`, `src/App.tsx`, `src/main.tsx`; rewrite `README.md`. Test: `src/App.test.tsx`.
+**Files:** Create `index.html`, `public/icon.png`, `src/assets/logo.webp`, `src/App.tsx`, `src/main.tsx`; rewrite `README.md`. Test: `src/App.test.tsx`.
 
-- [ ] Test: one `h1` with the spec headline; About us and Contact links target existing section ids; stealth and team copy present.
-- [ ] Run; expect failure. Implement, including the `noscript` text. Run; expect pass.
-- [ ] Run `npm run build`; expect success. View at 320, 390, 820 and 1280px: no sideways scroll, no console errors, keyboard focus visible. Commit.
+- [x] Test: one `h1` with the spec headline; About us and Contact links target existing section ids; stealth and team copy present.
+- [x] Run; expect failure. Implement, including the `noscript` text. Run; expect pass.
+- [x] Run `npm run build`; expect success. View at 320, 390, 820 and 1280px: no sideways scroll, no console errors, keyboard focus visible. Commit.

@@ -1,28 +1,36 @@
-# cebiso
+# Cebiso
 
-One-page website for Cebiso. Plain HTML, CSS and JavaScript with no build step.
+The Cebiso website: one page, built with React, Tailwind CSS and
+[shadcn/ui](https://ui.shadcn.com/) components.
 
-- `index.html`: page content
-- `styles.css`: styling (colours and fonts are set at the top)
-- `script.js`: the example year chart and the contact form
+## Run it
 
-## Run locally
+    npm install
+    npm run dev
 
-    python3 -m http.server 8000
+`npm test` runs the tests. `npm run build` writes the finished site to `dist/`.
 
-Then open http://localhost:8000.
+## Where things are
 
-## Connect the contact form
+- `src/App.tsx`: the page and most of its text
+- `src/components/audience-tabs.tsx`: the managers and employees switch
+- `src/components/contact-form.tsx`: the form
+- `src/index.css`: colours and font
 
-Submissions need somewhere to go. Create a form endpoint with a form service
-or your own backend, then put its URL in `index.html`:
+## Contact form
 
-    <form id="contact-form" data-endpoint="https://..." ...>
+Messages go through [FormSubmit](https://formsubmit.co/) to the address in
+`.env`.
 
-The form POSTs `reason`, `name`, `email` and `message` as form data and treats
-any 2xx response as sent. The endpoint must allow cross-origin requests from
-the site. Until it is set, visitors are told that their message was not sent.
+**Do this once, after publishing:** send a message from the live site.
+FormSubmit emails that address an activation link. Click it, then send a second
+message to check that it arrives. Until then, visitors are told their message
+wasn't sent. If the site moves to a new domain, repeat this.
 
-## Deploy
+The address in `.env` is visible in the published page. After activation,
+FormSubmit gives you a random alias. To hide the address, use the alias in its
+place in `.env` and rebuild.
 
-Upload the folder as it is to any static host.
+## Publish
+
+Run `npm run build` and upload the contents of `dist/` to any static host.

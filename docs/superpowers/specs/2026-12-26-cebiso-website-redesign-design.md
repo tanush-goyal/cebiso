@@ -27,7 +27,8 @@ mode, and details of how the product works.
 
 ## Anti-goals
 
-- Looking like the current site (green, slab serif, block chart).
+- Looking like the current site (slab serif, block chart). Green is fine now
+  that it comes from the logo.
 - Looking flashy: no scroll animations, gradients or decorative effects.
 - Claims we cannot support: no invented customers, statistics or testimonials.
 - A form that appears to work but loses messages.
@@ -57,14 +58,14 @@ static page needs no server.
         Short explanation. Launching soon.
                   [Get in touch]
 
-    ---- pink band ----------------------------------------
+    ---- mint band ----------------------------------------
               ( For managers | For employees )
       Heading and paragraph          Example card
     -------------------------------------------------------
 
       About us       Who we are, stealth mode, the team
 
-    ---- plum band ----------------------------------------
+    ---- teal band ----------------------------------------
       Join us or                     White card with form
       get in touch
     -------------------------------------------------------
@@ -100,12 +101,14 @@ the team is the default.
 
 ## Look
 
-- Colours: plum `#6b1f5c`, dark plum text `#35122f`, pink `#f5dfe7`, pale pink
-  `#f8edf1`, muted text `#725a6d`, white.
+- Colours, changed by the owner during the build from plum to match the logo:
+  teal `#015347`, near-black green text `#051e11`, mint `#dcf3e5`, pale mint
+  `#eef8f2`, muted text `#47615a`, white. The logo's brighter greens stay in the
+  logo, because white text on them is hard to read.
 - Type: Bricolage Grotesque throughout, stored with the site, not loaded from
   another service.
 - shadcn/ui components: Button, Card, Tabs, Radio Group, Input, Textarea, Label.
-- A new favicon: white "C" on plum.
+- The owner's logo in the header and footer, and its "C" as the browser icon.
 - On phones everything becomes one column, headings shrink, and nothing scrolls
   sideways. The switch stays above its content.
 
