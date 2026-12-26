@@ -33,4 +33,9 @@ place in `.env` and rebuild.
 
 ## Publish
 
-Run `npm run build` and upload the contents of `dist/` to any static host.
+Every change to `main` is tested, built and published to GitHub Pages by
+`.github/workflows/deploy.yml`. In the repository's Settings, Pages, the source
+must be "GitHub Actions". "Deploy from a branch" publishes the unbuilt files,
+which show as a blank page.
+
+To host it elsewhere, run `npm run build` and upload the contents of `dist/`.
