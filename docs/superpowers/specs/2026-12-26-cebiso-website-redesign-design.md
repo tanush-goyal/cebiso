@@ -27,6 +27,9 @@ through it.
 `#f69557` and peach `#ffdfca`. The logo joins the two: teal, coral and
 orange-red `#d15227`. Pale mint `#e8fbf2` and white are the backgrounds.
 
+**Font.** Figtree throughout (Open Font License), chosen to match the round letters in
+the logo. It replaces Bricolage Grotesque and is stored with the site.
+
 **Shapes.** Buttons are fully round, panels are square. No shadows, gradients,
 divider lines or small labels above headings. Headings fit on two lines.
 

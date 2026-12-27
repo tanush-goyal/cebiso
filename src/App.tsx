@@ -32,9 +32,9 @@ export function App() {
           <img src={logo} alt="Cebiso" width={700} height={191} className="h-7 w-auto min-[380px]:h-9 sm:h-11" />
           <nav aria-label="Main" className="flex items-center gap-1 sm:gap-2">
             <Button asChild variant="ghost" className="hidden px-4 text-base md:inline-flex"><a href="#how">How it works</a></Button>
-            <Button asChild variant="ghost" className="h-11 px-3 text-base sm:px-4"><a href="#about">About us</a></Button>
+            <Button asChild variant="ghost" className="h-11 px-2 text-base min-[380px]:px-3 sm:px-4"><a href="#about">About us</a></Button>
             <Button asChild variant="ghost" className="hidden px-4 text-base md:inline-flex"><a href="#questions">Questions</a></Button>
-            <Button asChild className="h-11 px-4 text-base sm:px-6"><a href="#contact">Contact us</a></Button>
+            <Button asChild className="h-11 px-3 text-base min-[380px]:px-4 sm:px-6"><a href="#contact">Contact us</a></Button>
           </nav>
         </header>
       </div>

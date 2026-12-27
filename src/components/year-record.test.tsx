@@ -14,7 +14,7 @@ test("moving through the year fills in the review, and moving back empties it", 
   await userEvent.keyboard("{End}")
   expect(slider).toHaveAttribute("aria-valuetext", "December")
   expect(screen.getByText("Trained two new starters")).toBeInTheDocument()
-  expect(screen.getByText("The whole year is here. Ready to review.")).toBeInTheDocument()
+  expect(screen.getByText("The whole year, ready to review.")).toBeInTheDocument()
 
   await userEvent.keyboard("{ArrowLeft}")
   expect(screen.getByText("11 of 12 months recorded")).toBeInTheDocument()
