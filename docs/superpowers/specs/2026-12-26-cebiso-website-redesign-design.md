@@ -1,5 +1,42 @@
 # Cebiso website redesign
 
+> **Updated 2026-12-27.** The owner asked for a more dynamic page that looks less
+> generated, the "Two sides" colours, more confident wording, and a clear
+> statement of what Cebiso does. This section replaces "The page", "Look" and
+> "Magic UI additions" below, and the ban on scroll animation. Goals, form
+> behaviour and the rule against unsupported claims still stand.
+
+## Current design
+
+**Idea.** A person's year fills in and becomes a review. The visitor can drag
+through it.
+
+1. **Opening:** "Performance reviews you can stand behind", then a sentence that
+   says what Cebiso is and does.
+2. **See a year become a review:** a slider from January to December. It plays
+   once by itself and stops as soon as someone uses it.
+3. **March matters as much as December:** the same examples in two moving rows,
+   with a pause button.
+4. **Managers and employees**, side by side: a list Cebiso has already ticked
+   off, and suggested action items to tick.
+5. **About us:** "Built by industry experts". The two halves of the logo join on
+   scrolling.
+6. **Questions**, then the **form**, then the name at full width.
+
+**Colours.** Managers are teal `#015347` and mint `#c8f1de`; employees are coral
+`#f69557` and peach `#ffdfca`. The logo joins the two: teal, coral and
+orange-red `#d15227`. Pale mint `#e8fbf2` and white are the backgrounds.
+
+**Shapes.** Buttons are fully round, panels are square. No shadows, gradients,
+divider lines or small labels above headings. Headings fit on two lines.
+
+**Components.** shadcn/ui: Button, Slider, Accordion, Input, Textarea, Radio
+Group, Label. Magic UI: Text Animate, Marquee, Blur Fade. Untitled UI: Checkbox
+(MIT licence, built on React Aria).
+
+**Reduced motion.** The slider starts at December, the rows stand still and wrap,
+and the logo is already joined.
+
 ## Intent
 
 Cebiso is a performance management startup in stealth mode, launching soon. The

@@ -1,8 +1,8 @@
 # Cebiso
 
 The Cebiso website: one page, built with React, Tailwind CSS and
-[shadcn/ui](https://ui.shadcn.com/) and [Magic UI](https://magicui.design/)
-components.
+[shadcn/ui](https://ui.shadcn.com/), [Magic UI](https://magicui.design/) and
+[Untitled UI](https://www.untitledui.com/react) components.
 
 ## Run it
 
@@ -14,8 +14,12 @@ components.
 ## Where things are
 
 - `src/App.tsx`: the page and most of its text
-- `src/components/audience-tabs.tsx`: the managers and employees switch
-- `src/components/record-flow.tsx`: the diagram under the headline
+- `src/components/year-record.tsx`: the slider that fills in a review
+- `src/lib/example-year.ts`: the example person’s twelve months
+- `src/components/work-marquee.tsx`: the moving rows of examples
+- `src/components/two-sides.tsx`: what managers and employees get
+- `src/components/questions.tsx`: questions and answers
+- `src/components/joining-mark.tsx`: the large logo in About us
 - `src/components/contact-form.tsx`: the form
 - `src/index.css`: colours and font
 
