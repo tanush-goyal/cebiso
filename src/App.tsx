@@ -29,7 +29,7 @@ export function App() {
 
       <div className="bg-muted px-5 sm:px-8">
         <header className={`${wide} flex items-center justify-between py-5`}>
-          <img src={logo} alt="Cebiso" width={700} height={191} className="h-7 w-auto min-[380px]:h-9 sm:h-11" />
+          <img src={logo} alt="Cebiso" width={700} height={191} className="h-6 w-auto min-[380px]:h-9 sm:h-11" />
           <nav aria-label="Main" className="flex items-center gap-1 sm:gap-2">
             <Button asChild variant="ghost" className="hidden px-4 text-base md:inline-flex"><a href="#how">How it works</a></Button>
             <Button asChild variant="ghost" className="h-11 px-2 text-base min-[380px]:px-3 sm:px-4"><a href="#about">About us</a></Button>
