@@ -5,16 +5,17 @@ import { App } from "./App"
 test("has one main headline, and says who and when", () => {
   render(<App />)
   expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1)
-  expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("One record that both sides can trust")
+  expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("you can stand behind")
   expect(screen.getAllByRole("img", { name: "Cebiso" })[0]).toBeVisible()
-  expect(screen.getByText(/built by a team of industry experts and brilliant minds/)).toBeVisible()
-  expect(screen.getByText(/stealth mode/)).toBeVisible()
+  expect(screen.getByRole("heading", { name: "Built by industry experts" })).toBeVisible()
+  expect(screen.getByText(/Cebiso is performance management software. It records/)).toBeInTheDocument()
+  expect(screen.getByText(/We’re in stealth mode while we build, and we’ll launch soon. If/)).toBeInTheDocument()
 })
 
 test("every in-page link has a destination", () => {
   const { container } = render(<App />)
   expect(screen.getByRole("link", { name: "About us" })).toHaveAttribute("href", "#about")
-  expect(screen.getByRole("link", { name: "Contact" })).toHaveAttribute("href", "#contact")
+  expect(screen.getAllByRole("link", { name: "Contact us" })[0]).toHaveAttribute("href", "#contact")
   for (const link of container.querySelectorAll("a[href^='#']"))
     expect(container.querySelector(link.getAttribute("href")!)).toBeInTheDocument()
 })
